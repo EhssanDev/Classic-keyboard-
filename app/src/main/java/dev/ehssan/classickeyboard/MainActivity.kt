@@ -7,6 +7,7 @@ import android.os.Bundle
 import android.provider.Settings
 import android.view.Gravity
 import android.view.View
+import android.view.ViewGroup
 import android.view.ViewGroup.LayoutParams.MATCH_PARENT
 import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 import android.view.inputmethod.InputMethodManager
@@ -44,7 +45,7 @@ class MainActivity : Activity() {
         root = LinearLayout(this)
         root.orientation = LinearLayout.VERTICAL
         root.setPadding(dp(20), dp(28), dp(20), dp(28))
-        scroll.addView(root, ScrollView.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
+        scroll.addView(root, ViewGroup.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
         setContentView(scroll)
 
         root.addView(header())
