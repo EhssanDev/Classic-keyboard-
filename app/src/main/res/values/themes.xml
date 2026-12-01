@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ClassicKeyboard" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ck_primary</item>
+        <item name="colorPrimaryDark">@color/ck_surface</item>
+        <item name="colorAccent">@color/ck_brass</item>
+        <item name="android:windowBackground">@color/ck_surface</item>
+        <item name="android:statusBarColor">@color/ck_surface</item>
+        <item name="android:navigationBarColor">@color/ck_surface</item>
+    </style>
+
+    <style name="Theme.ClassicKeyboard.Ime" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowBackground">@color/ck_bg_deck</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

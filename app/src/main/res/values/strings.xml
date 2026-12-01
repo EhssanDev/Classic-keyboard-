@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Classic Keyboard</string>
+    <string name="subtype_en">English (QWERTY)</string>
+    <string name="subtype_ar">العربية</string>
+    <string name="ime_name">Classic Keyboard</string>
+</resources>

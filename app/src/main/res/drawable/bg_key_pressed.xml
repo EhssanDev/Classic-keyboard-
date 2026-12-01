@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/ck_brass" />
+        </shape>
+    </item>
+    <item android:bottom="1.6dp" android:left="1.6dp" android:right="1.6dp" android:top="1.6dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/ck_key_body_pressed" />
+        </shape>
+    </item>
+</layer-list>
